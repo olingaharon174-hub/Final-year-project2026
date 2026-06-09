@@ -1,0 +1,14 @@
+
+========================================
+Gganda Restaurant Ordering Server is Live!
+Listening on http://localhost:3000
+Operating in Database Mode: SQLITE
+========================================
+
+SQLite Run Error: SQLITE_ERROR: duplicate column name: customer_name SQL: ALTER TABLE customers ADD COLUMN customer_name VARCHAR(100) NULL Params: []
+Kitchen accounts missing! Running robust multi-role account seeding...
+Auto-seeded missing multi-role accounts successfully:
+ - Admin: "admin" / "admin123" (Password: "admin123")
+ - Kitchen: "kitchen" / "kitchen123" (Password: "kitchen123")
+ - User: "user" / "user123" (Password: "user123")
+Database tables aligned successfully on server boot.
